@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Enlong Fan — Software Engineer</title>
+<meta name="description" content="Enlong Fan — Software Engineer specializing in ML infrastructure, data pipelines, and distributed systems." />
+<style>
+  :root {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --border: #21262d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --accent-soft: rgba(88, 166, 255, 0.12);
+    --max: 820px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+  /* Hero */
+  header.hero {
+    padding: 80px 0 48px;
+    border-bottom: 1px solid var(--border);
+  }
+  header.hero h1 {
+    font-size: clamp(2.2rem, 6vw, 3.2rem);
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+  header.hero .role {
+    font-size: 1.15rem;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  header.hero p.bio {
+    color: var(--muted);
+    max-width: 620px;
+    font-size: 1.05rem;
+  }
+  .contacts {
+    margin-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .contacts a, .contacts span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    color: var(--text);
+  }
+  .contacts a:hover { border-color: var(--accent); text-decoration: none; }
+
+  /* Sections */
+  section { padding: 48px 0; border-bottom: 1px solid var(--border); }
+  section h2 {
+    font-size: 1.4rem;
+    margin-bottom: 28px;
+    letter-spacing: -0.01em;
+  }
+  section h2::before {
+    content: "";
+    display: inline-block;
+    width: 22px; height: 3px;
+    background: var(--accent);
+    border-radius: 2px;
+    vertical-align: middle;
+    margin-right: 12px;
+  }
+
+  /* Timeline / experience */
+  .item { margin-bottom: 36px; }
+  .item:last-child { margin-bottom: 0; }
+  .item-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .item-head .co { font-size: 1.1rem; font-weight: 700; }
+  .item-head .date { color: var(--muted); font-size: 0.88rem; white-space: nowrap; }
+  .item .sub {
+    color: var(--accent);
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+  }
+  .item ul { list-style: none; }
+  .item li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 8px;
+    color: var(--text);
+    font-size: 0.96rem;
+  }
+  .item li::before {
+    content: "▹";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .item li strong { color: #fff; }
+
+  /* Skills */
+  .skill-group { margin-bottom: 20px; }
+  .skill-group h3 { font-size: 0.95rem; color: var(--muted); margin-bottom: 10px; font-weight: 600; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    background: var(--accent-soft);
+    border: 1px solid rgba(88,166,255,0.25);
+    color: var(--accent);
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+  }
+
+  /* Education */
+  .edu-item { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px; margin-bottom: 18px; }
+  .edu-item .school { font-weight: 700; }
+  .edu-item .degree { color: var(--muted); font-size: 0.92rem; }
+  .edu-item .date { color: var(--muted); font-size: 0.88rem; }
+
+  footer { padding: 40px 0 60px; text-align: center; color: var(--muted); font-size: 0.88rem; }
+
+  @media (max-width: 560px) {
+    header.hero { padding: 56px 0 36px; }
+    .item-head .date { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Enlong Fan</h1>
+    <div class="role">Software Engineer · ML &amp; System Infrastructure</div>
+    <p class="bio">
+      Software engineer at LinkedIn building ML observability and feature platforms for
+      large-scale recommendation systems. Experience spans full-stack development,
+      distributed data pipelines, and cloud infrastructure across LinkedIn, Oracle Cloud, and Amazon.
+    </p>
+    <div class="contacts">
+      <a href="mailto:tomfan19951995@gmail.com">✉ tomfan19951995@gmail.com</a>
+      <a href="https://www.linkedin.com/in/enlong-fan-30524b15b/" target="_blank" rel="noopener">in LinkedIn</a>
+      <a href="https://github.com/tomfan1995" target="_blank" rel="noopener">⌥ GitHub</a>
+      <span>📍 Santa Clara, CA</span>
+    </div>
+  </div>
+</header>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+
+    <div class="item">
+      <div class="item-head">
+        <span class="co">LinkedIn</span>
+        <span class="date">Jul 2024 – Present</span>
+      </div>
+      <div class="sub">Software Engineer, System Infrastructure · Sunnyvale, CA</div>
+      <ul>
+        <li>Led end-to-end delivery of an <strong>ML Observability Admin Dashboard</strong>, driving full-stack design from gRPC APIs and Temporal workflows to a React/TypeScript UI, providing visibility into health across <strong>1000+ production ML models</strong> and enabling faster incident triage.</li>
+        <li>Built the end-to-end <strong>UFR feature pipeline</strong> for new Feed GR models, processing encrypted Kafka-derived feature logs from hourly OpenHouse/HDFS partitions with Spark-based flattening, aggregation, and consolidation, plus an Airflow config-driven DAG factory to onboard new PyTorch model types with minimal config changes.</li>
+        <li>Owned the <strong>Feature Statistics platform</strong> for ADS Generative Recommendation (GR) models, extending support to multi-model PyTorch and LLM-based architectures and integrating with a near-real-time metrics platform for ads ranking quality monitoring.</li>
+        <li>Built a <strong>feature observability platform</strong> — Java/gRPC APIs for feature metadata, coverage, stats across tensor/vector/numerical/string types, and drift detection, with React UI pages to help ML engineers debug production feature degradation.</li>
+        <li>Drove performance initiatives across the feature pipeline (Spark AQE tuning, dynamic allocation, DAO parallelization), improving reliability and reducing end-to-end latency of hourly feature aggregation.</li>
+        <li>Led migration of offline feature jobs from a legacy scheduler to <strong>Airflow</strong> and dashboards from Trino to MySQL, consolidating fragmented infra into a unified MLOps platform.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <span class="co">A&amp;C Technology, Inc.</span>
+        <span class="date">Feb 2023 – Nov 2023</span>
+      </div>
+      <div class="sub">Software Engineer · Irvine, CA</div>
+      <ul>
+        <li>Developed the backend for a biometrics-integrated digital identity network, using <strong>Amazon Rekognition</strong> for face liveness detection, with FaceIDs in DynamoDB and images in S3.</li>
+        <li>Developed a <strong>DPOS-like consensus mechanism</strong> in Substrate and integrated Mimblewimble for transaction privacy, achieving a 30% reduction in storage vs. traditional blockchains.</li>
+        <li>Added Rate Limiter middleware to HTTP services to control request rates.</li>
+        <li>Implemented an ear/eye-detection pre-filter to drop irrelevant requests to Rekognition, cutting API costs by 30%.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <span class="co">Oracle Cloud Infrastructure</span>
+        <span class="date">Nov 2020 – Dec 2022</span>
+      </div>
+      <div class="sub">Software Engineer · Seattle, WA</div>
+      <ul>
+        <li>Designed and shipped <strong>OSS (Oracle Streaming Service)</strong> as a new source integration for Service Connector Hub, enabling Kafka-based ingestion across 12+ OCI regions.</li>
+        <li>Built implicit and explicit task scheduling for connector workers, cutting end-to-end pipeline latency from 45s to 28s (p95) under production load.</li>
+        <li>Owned regional rollout tooling in <strong>Terraform</strong> (SSH, bastion, alarms, IAM), reducing new-region bring-up from 3 weeks to under 5 days.</li>
+        <li>Instrumented the orchestration service with Prometheus + Grafana, defining SLO-based alerts that caught 3 production incidents before customer impact.</li>
+        <li>Contributed to on-call; triaged and resolved 20+ production tickets involving Kafka consumer lag, throttling, and cross-region replication.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <span class="co">Amazon</span>
+        <span class="date">Jun 2019 – Aug 2019</span>
+      </div>
+      <div class="sub">Software Engineer Intern · Seattle, WA</div>
+      <ul>
+        <li>Developed a <strong>React-based EC2 provisioning portal</strong> featuring UDHCP info display, EC2 instance blocking, operation log search, and Canary deployment monitoring.</li>
+        <li>Designed RESTful APIs for EC2 management, log search, and Canary monitoring via AWS API Gateway; hosted the frontend on S3.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <span class="co">Amazon</span>
+        <span class="date">Summer 2018</span>
+      </div>
+      <div class="sub">Education Program Manager Intern · Beijing, China</div>
+      <ul>
+        <li>Built an <strong>AWS Lambda</strong> function with SNS + SES to automate generating and emailing registration codes to students.</li>
+        <li>Developed an educational project teaching students to deploy a shopping site on AWS (S3, EC2, RDS, CloudFront, Route 53) with CI/CD via CodePipeline and CodeDeploy.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="item">
+      <div class="item-head">
+        <span class="co">Discriminative Weighted Band Selection via one-class SVM</span>
+        <span class="date">2017</span>
+      </div>
+      <div class="sub">Python · SVM · Hyper-Spectral Imagery</div>
+      <ul>
+        <li>Introduced a one-class SVM model to learn discriminative band weights, selecting high-weight bands per class for storage and classification.</li>
+        <li>Evaluated on the Pavia Centre and Indian Pines public datasets.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Technical Skills</h2>
+    <div class="skill-group">
+      <h3>Languages</h3>
+      <div class="chips">
+        <span class="chip">Python</span><span class="chip">Java</span><span class="chip">Go</span>
+        <span class="chip">C++</span><span class="chip">C</span><span class="chip">JavaScript</span><span class="chip">SQL</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>Frameworks &amp; Libraries</h3>
+      <div class="chips">
+        <span class="chip">Airflow</span><span class="chip">Temporal</span><span class="chip">Spark</span>
+        <span class="chip">Kafka</span><span class="chip">React</span><span class="chip">HTML/CSS</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>Tools &amp; Databases</h3>
+      <div class="chips">
+        <span class="chip">AWS</span><span class="chip">GCP</span><span class="chip">Kubernetes</span>
+        <span class="chip">Docker</span><span class="chip">Git</span><span class="chip">MySQL</span>
+        <span class="chip">DynamoDB</span><span class="chip">Claude Code</span><span class="chip">Cursor</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="edu-item">
+      <div>
+        <div class="school">University of Southern California</div>
+        <div class="degree">M.S. in Computer Science · Los Angeles, CA</div>
+      </div>
+      <div class="date">Aug 2018 – May 2020</div>
+    </div>
+    <div class="edu-item">
+      <div>
+        <div class="school">Beihang University (BUAA)</div>
+        <div class="degree">B.Eng. in Computer Science and Engineering · Beijing, China</div>
+      </div>
+      <div class="date">Sep 2013 – May 2017</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © <span id="year"></span> Enlong Fan · Built with HTML &amp; CSS · Hosted on GitHub Pages
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
